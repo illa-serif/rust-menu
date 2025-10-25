@@ -1,0 +1,144 @@
+body {
+  background-color: gainsboro;
+  font-family: sans-serif;
+  background-image: url(https://textur.gas-kvas.com/uploads/posts/2024-10/textur-gas-kvas-com-ev02-p-tekstura-chernii-shum-3.jpg);
+}
+
+.play {
+  font-size: 50px;
+  font-weight: 500px;
+  margin-left: 50px;
+  opacity: 0.6;
+  text-decoration: none;
+  color: white;
+}
+
+.store {
+  font-size: 50px;
+  font-weight: 500px;
+  margin-left: 50px;
+  opacity: 0.6;
+  text-decoration: none;
+  color: white;
+}
+
+.help {
+  font-size: 50px;
+  font-weight: 500px;
+  margin-left: 50px;
+  opacity: 0.6;
+  text-decoration: none;
+  color: white;
+}
+
+.rust {
+  font-size: 50px;
+  font-weight: 500px;
+  margin-left: 50px;
+  opacity: 0.6;
+  text-decoration: none;
+  color: white;
+}
+
+.settings {
+  font-size: 50px;
+  font-weight: 500px;
+  margin-left: 50px;
+  opacity: 0.6;
+  text-decoration: none;
+  color: white;
+}
+
+.leave {
+  font-size: 50px;
+  font-weight: 500px;
+  margin-left: 50px;
+  opacity: 0.6;
+  text-decoration: none;
+  color: white;
+}
+
+.leave:hover {
+  font-size: 100px;
+  font-weight: 500px;
+  margin-left: 50px;
+  opacity: 1;
+  color: red;
+  transition: 0.7s ease-out;
+}
+
+.rust:hover {
+  font-size: 100px;
+  font-weight: 500px;
+  margin-left: 50px;
+  opacity: 1;
+  color: lightcoral;
+  transition: 0.7s ease-out;
+}
+
+.help:hover {
+  font-size: 100px;
+  font-weight: 500px;
+  margin-left: 50px;
+  opacity: 1;
+  text-decoration: none;
+  color: lightcoral;
+  transition: 0.7s ease-out;
+}
+
+.store:hover {
+  font-size: 100px;
+  font-weight: 500px;
+  margin-left: 50px;
+  opacity: 1;
+  text-decoration: none;
+  color: lightcoral;
+  transition: 0.7s ease-out;
+}
+
+.play:hover {
+  font-size: 100px;
+  font-weight: 500px;
+  margin-left: 50px;
+  opacity: 1;
+  text-decoration: none;
+  color: red;
+  transition: 0.7s ease-out;
+}
+
+.settings:hover {
+  font-size: 100px;
+  font-weight: 500px;
+  margin-left: 50px;
+  opacity: 1;
+  text-decoration: none;
+  color: lightcoral;
+  transition: 0.7s ease-out;
+}
+
+.img-next {
+  color: white;
+  position: absolute;
+  top: -25px;
+  right: 975px;
+  font-size: 50px;
+}
+
+.img-next:hover {
+  color: red;
+  position: absolute;
+  top: -25px;
+  right: 1000px;
+  font-size: 50px;
+  transition: 0.7s ease-out;
+}
+
+.img-1 {
+  width: 75px;
+}
+
+.img-1:hover {
+  width: 120px;
+  transition: 0.7s ease-out;
+}
+
