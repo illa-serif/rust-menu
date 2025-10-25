@@ -1,0 +1,20 @@
+<html>
+    <head>
+        <title>rust-menu</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <img src="data:image/png;base64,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" width="75px" class="img-1"/>
+            <p class="img-next">RUST</p>
+        </header>
+        <main>
+            <a href="https://rust.facepunch.com/" class="play">PLAY</a><br>
+            <a href="https://rust.facepunch.com/store/#featured" class="store">STORE</a><br>
+            <a href="https://rust.facepunch.com/support" class="help">HElP</a><br>
+            <a href="https://rust.facepunch.com/companion/" class="rust">RUST+</a><br>
+            <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3288259810" class="settings">SETTINGS</a><br>
+            <a href="" class="leave">LEAVE</a><br>
+        </main>
+    </body>
+</html>
